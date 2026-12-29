@@ -1614,6 +1614,10 @@ strength <- function(
   }
   # END GENERATED ARG_HANDLE
 
+  if (missing(mode)) {
+    warn_mode_default(graph, "strength")
+  }
+
   if (is.null(vertices)) {
     vertices <- V(graph)
   }
