@@ -5149,14 +5149,6 @@ SEXP Rx_igraph_write_graph_dimacs(SEXP graph, SEXP file,
 }
 
 /* TOP-LEVEL: called from R via .Call; must use IGRAPH_R_CHECK */
-  return result;
-}
-
-/* TOP-LEVEL: called from R via .Call; must use IGRAPH_R_CHECK */
-  return result;
-}
-
-/* TOP-LEVEL: called from R via .Call; must use IGRAPH_R_CHECK */
 SEXP Rx_igraph_maximal_cliques(SEXP graph, SEXP psubset,
                               SEXP pminsize, SEXP pmaxsize) {
 
